@@ -1,4 +1,4 @@
-# Hi, I'm Sanket 👋
+# Hi, I'm Sanket 
 
 **Technical Research Analyst at Intellipaat**, based in Bengaluru, India.
 
