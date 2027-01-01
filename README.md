@@ -9,7 +9,7 @@ I turn raw data into clear reports and dashboards, and I build full-stack and AI
 
 ## What I do
 
-- 📊 Analyse 50K+ records with SQL and Excel, and maintain 5 Power BI dashboards
+- 📊 Analysed 50K+ records with SQL and Excel, and built 5 Power BI dashboards
 - ⚙️ Automated weekly reporting, saving about 5 hours of manual work every week
 - 🤖 Build web apps with React, Next.js and Node.js, and connect them to AI models
 - 🎓 B.Tech in Computer Science and Engineering, SRM Institute of Science and Technology (CGPA 9.14/10)
